@@ -1,0 +1,79 @@
+/* #250902#38040e#640d14#800e13#ad2831 */
+
+* {
+    padding: 0;
+    margin: 0 24px;
+    box-sizing: border-box;
+}
+
+html {
+    /* font-size: 10px; */
+    /* 10px / 16px = 0.625 = 62.5% */
+    /* Percentage of user's browser font-size setting */
+    font-size: 62.5%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Jersey 10', cursive;
+    line-height: 1;
+    font-weight: 400;
+    color: #ad2831;
+    background-color: #38040e;
+                position: relative; /* برای قرار دادن خطوط */
+}
+
+.header {
+    font-size: 96px;
+    -webkit-text-stroke: 0.4px black;
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.all-in-box {
+    font-size: 32px;
+    text-align: center;
+    -webkit-text-stroke: 0.4px black;
+}
+
+.guide {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 48px;
+}
+
+.lets-start {
+    font-size: 52px;
+    margin-bottom: 24px;
+}
+
+.game-container {
+    background-color: #250902; /* پس‌زمینه باکس */
+    border: 4px solid #800e13; /* حاشیه نئونی سبز */
+    box-shadow: 0 0 15px #800e13, 0 0 30px #ad2831; /* افکت نئونی */
+    padding: 48px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+         position: relative; /* برای قرار گرفتن بالای خطوط */
+            z-index: 1; /* باکس بالای خطوط قرار بگیره */
+    animation: glow 1.5s ease-in-out infinite alternate; /* انیمیشن درخشش */
+
+}
+        /* خطوط افقی */
+ body::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 4px;
+            background: #ad2831; /* رنگ نئونی سبز */
+            box-shadow: 0 0 10px #ad2831, 0 0 20px #ad2831; /* افکت نئونی */
+        }
+
+
+body::after {
+    top: 90%; /* خط پایینی در 70% ارتفاع صفحه */
+}
