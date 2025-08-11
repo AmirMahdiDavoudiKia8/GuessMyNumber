@@ -40,6 +40,8 @@ body {
 }
 
 .guide {
+    font-size: 32px;
+    text-align: center;
     display: flex;
     flex-direction: column;
     margin-bottom: 48px;
@@ -47,10 +49,14 @@ body {
 
 .lets-start {
     font-size: 52px;
-    margin-bottom: 24px;
+    margin-bottom: 28px;
+    text-align: center;
 }
 
 .game-container {
+    font-family: 'Jersey 10', cursive;
+    color: chocolate;
+    font-size: 32px;
     background-color: #250902; /* پس‌زمینه باکس */
     border: 4px solid #800e13; /* حاشیه نئونی سبز */
     box-shadow: 0 0 15px #800e13, 0 0 30px #ad2831; /* افکت نئونی */
@@ -58,22 +64,74 @@ body {
     border-radius: 20px;
     text-align: center;
     width: 300px;
-         position: relative; /* برای قرار گرفتن بالای خطوط */
-            z-index: 1; /* باکس بالای خطوط قرار بگیره */
+    position: relative; /* برای قرار گرفتن بالای خطوط */
+    z-index: 1; /* باکس بالای خطوط قرار بگیره */
     animation: glow 1.5s ease-in-out infinite alternate; /* انیمیشن درخشش */
 
 }
         /* خطوط افقی */
  body::after {
-            content: '';
-            position: absolute;
-            width: 100%;
-            height: 4px;
-            background: #ad2831; /* رنگ نئونی سبز */
-            box-shadow: 0 0 10px #ad2831, 0 0 20px #ad2831; /* افکت نئونی */
-        }
+    margin: 0;
+    content: '';
+    position: absolute;
+    width: 120%;
+    height: 4px;
+    background: #ad2831; /* رنگ نئونی سبز */
+    box-shadow: 0 0 10px #ad2831, 0 0 20px #ad2831; /* افکت نئونی */
+}
 
 
 body::after {
-    top: 90%; /* خط پایینی در 70% ارتفاع صفحه */
+    top: 68%; /* خط پایینی در 70% ارتفاع صفحه */
+}
+
+.check--btn {
+    font-family: 'Jersey 10', cursive;
+    position: absolute;
+    color: #ad2831;
+    background-color:#250902;
+    top: 375px;
+    right: 870px;
+    border: 4px solid #250902;
+    width: 48px;
+    height: 32px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.guess {
+    background-color:#250902;
+    width: 300px;   
+}
+
+.high-score {
+    display: grid;
+    grid-template-rows:  repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 32px;
+}
+
+.score--2 {
+    display: flex;
+    font-size: 48px;
+}
+
+.score--num {
+    justify-content: right;
+}
+
+.again {
+    font-size: 32px;
+    position: fixed;
+    bottom: 8px;
+    left: 8px;
+    padding: 0;
+    margin: 0;
+    margin-top: 32px;
+    font-family: 'Jersey 10', cursive;
+    color: #ad2831;
+    background-color:#250902;
+    border: 4px solid #250902;
+    width: 96px;
+    height: 68px;
+    cursor: pointer;
 }
